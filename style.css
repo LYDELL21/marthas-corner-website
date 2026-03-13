@@ -1,0 +1,215 @@
+body{
+margin:0;
+font-family:Arial;
+background:#fafafa;
+}
+
+/* NAVBAR */
+
+.navbar{
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:20px 60px;
+background:black;
+color:white;
+position:sticky;
+top:0;
+z-index:1000;
+}
+
+.navbar a{
+color:white;
+margin-left:20px;
+text-decoration:none;
+}
+
+.logo{
+font-size:22px;
+font-weight:bold;
+}
+
+/* HERO */
+
+.hero{
+height:100vh;
+background:url("images/hero.jpg") center/cover no-repeat;
+display:flex;
+align-items:center;
+justify-content:center;
+}
+
+.hero-overlay{
+background:rgba(0,0,0,0.5);
+padding:60px;
+text-align:center;
+color:white;
+}
+
+.hero h1{
+font-size:70px;
+}
+
+.btn{
+background:#ff6b35;
+padding:12px 25px;
+color:white;
+text-decoration:none;
+border-radius:5px;
+}
+
+/* ABOUT */
+
+.about{
+padding:80px;
+text-align:center;
+max-width:800px;
+margin:auto;
+}
+
+/* DISHES */
+
+.dishes{
+padding:80px;
+text-align:center;
+}
+
+.dish-grid{
+display:grid;
+grid-template-columns:repeat(3,1fr);
+gap:30px;
+margin-top:40px;
+}
+
+/* FIXED IMAGE SIZE */
+
+.dish img{
+width:100%;
+height:220px;        /* added */
+object-fit:cover;    /* added */
+border-radius:10px;
+transition:0.3s;
+}
+
+.dish img:hover{
+transform:scale(1.05);
+}
+
+/* GALLERY */
+
+.gallery{
+padding:80px;
+text-align:center;
+}
+
+.gallery-grid{
+display:grid;
+grid-template-columns:repeat(4,1fr);
+gap:20px;
+margin-top:40px;
+}
+
+/* FIXED IMAGE SIZE */
+
+.gallery img{
+width:100%;
+height:220px;       /* added */
+object-fit:cover;   /* added */
+border-radius:10px;
+transition:0.3s;
+}
+
+.gallery img:hover{
+transform:scale(1.05);
+}
+
+/* PARALLAX */
+
+.parallax{
+height:400px;
+background:url("images/restaurant.jpg") center/cover fixed;
+display:flex;
+align-items:center;
+justify-content:center;
+color:white;
+font-size:40px;
+}
+
+/* CONTACT */
+
+.contact{
+padding:80px;
+text-align:center;
+}
+
+/* FOOTER */
+
+footer{
+background:#111;
+color:white;
+text-align:center;
+padding:40px;
+}
+
+/* MOBILE */
+
+@media (max-width:768px){
+
+.navbar{
+flex-direction:column;
+}
+
+.dish-grid{
+grid-template-columns:1fr;
+}
+/* FOOD CARD STYLE */
+
+.dish-card{
+background:white;
+border-radius:12px;
+overflow:hidden;
+box-shadow:0 8px 20px rgba(0,0,0,0.1);
+transition:0.3s;
+}
+
+.dish-card:hover{
+transform:translateY(-8px);
+box-shadow:0 20px 35px rgba(0,0,0,0.2);
+}
+
+.dish-card img{
+width:100%;
+height:220px;
+object-fit:cover;
+transition:0.4s;
+}
+
+.dish-card:hover img{
+transform:scale(1.1);
+}
+
+.dish-info{
+padding:18px;
+text-align:left;
+}
+
+.dish-info h3{
+margin:0;
+font-size:20px;
+}
+
+.dish-info p{
+margin-top:8px;
+color:#777;
+font-size:14px;
+}
+
+.gallery-grid{
+grid-template-columns:1fr;
+}
+
+.hero h1{
+font-size:40px;
+}
+
+}
